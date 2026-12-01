@@ -1,14 +1,3 @@
-const LT_STORES = [
-  { name: "Knygos.lt", url: "https://www.knygos.lt/lt/knygos/lengvas-budas-tapti-it-specialistu/" },
-  { name: "Boku.lt", url: "https://boku.lt/en/products/lengvas-budas-tapti-it-specialistu" },
-  { name: "Pigu.lt", url: "https://pigu.lt/lt/knygos/dalykine-moksline-literatura/enciklopedijos-ir-zinynai/lengvas-budas-tapti-it-specialistu?id=261701797" },
-  { name: "Mano akcija", url: "https://www.manoakcija.lt/akcijos/lengvas-b%C5%ABdas-tapti-it-specialistu" },
-  { name: "Patogu pirkti", url: "https://www.patogupirkti.lt/knyga/lengvas-budas-tapti-it-specialistu.html" },
-  { name: "Pegasas", url: "https://www.pegasas.lt/lengvas-budas-tapti-it-specialistu-22750762/" },
-  { name: "Vaga", url: "https://vaga.lt/lengvas-budas-tapti-it-specialistu" },
-  { name: "Varle.lt", url: "https://www.varle.lt/knygos/knyga-lengvas-budas-tapti-it-specialistu--53900885.html" }
-];
-
 const STORY_IMAGES = [
    "stories/story-01.jpg",
    "stories/story-02.jpg",
@@ -19,21 +8,6 @@ const STORY_IMAGES = [
 ];
 
 const $ = (selector, root = document) => root.querySelector(selector);
-
-function renderStores() {
-  const container = $("#ltStores");
-  if (!container) return;
-
-  container.innerHTML = LT_STORES.map(store => `
-    <a class="store-card" href="${store.url}" target="_blank" rel="noopener">
-      <span>
-        <strong>${store.name}</strong>
-        <small>Pirkti Lietuvoje</small>
-      </span>
-      <em>Atidaryti</em>
-    </a>
-  `).join("");
-}
 
 function renderStories() {
   const grid = $("#storiesGrid");
@@ -71,7 +45,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const year = $("#year");
   if (year) year.textContent = new Date().getFullYear();
 
-  renderStores();
   renderStories();
   initMenu();
 });

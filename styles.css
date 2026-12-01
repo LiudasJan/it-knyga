@@ -106,6 +106,7 @@ h1{
   margin:0 0 28px;
 }
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.cards + .hero-actions{margin-top:16px}
 .button{
   display:inline-flex;
   align-items:center;
@@ -177,7 +178,7 @@ h2{
   border-radius:var(--radius);
 }
 .card{padding:24px}
-.card h3,.buy-panel h3{font-size:22px;margin:0 0 10px;letter-spacing:-.02em}
+.card h2,.card h3,.buy-panel h3{font-size:22px;margin:0 0 10px;letter-spacing:-.02em}
 .card p,.muted,.section-head p,.helper{
   color:var(--muted);
   line-height:1.55;
@@ -226,7 +227,7 @@ h2{
   margin-top:22px;
   padding-top:20px;
 }
-.direct-box h4{font-size:18px;margin:0 0 8px}
+.direct-box h3{font-size:18px;margin:0 0 8px}
 .direct-box p{color:var(--muted);line-height:1.5;margin:0 0 12px}
 
 .goodreads{
