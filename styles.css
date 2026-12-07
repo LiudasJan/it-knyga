@@ -349,6 +349,19 @@ code{background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 
   font-weight:800;
 }
 
+.related-book-link{display:inline-block;margin-top:12px;color:var(--blue);text-decoration:underline}
+#api-testavimas{scroll-margin-top:72px}
+.related-book{
+  display:grid;
+  grid-template-columns:minmax(110px,180px) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(20px,4vw,48px);
+}
+.related-book img{display:block;width:100%;height:auto}
+.related-book .section-kicker{color:var(--blue);font-size:12px;margin-bottom:10px}
+.related-book h2{font-size:clamp(28px,4vw,44px)}
+.related-book .button{margin-top:18px}
+
 .faq-list{max-width:860px;margin:0 auto;padding:10px;background:transparent;border:0}
 .faq-list details{padding:20px;margin-bottom:10px}
 .faq-list summary{font-size:18px;font-weight:900;cursor:pointer}
@@ -391,6 +404,8 @@ code{background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 
 }
 
 @media (max-width:520px){
+  .related-book{grid-template-columns:1fr}
+  .related-book img{max-width:140px}
   .wrap{padding:0 16px}
   .section{padding:46px 0}
   h1{font-size:48px}
