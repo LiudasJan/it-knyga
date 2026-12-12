@@ -3,7 +3,7 @@ body {
   font-family: Tahoma, Arial, sans-serif;
   background: #3a6ea5;
   color: #111;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .xp-window {
@@ -87,6 +87,7 @@ body {
 }
 
 .logo {
+  margin: 0;
   font-family: Georgia, serif;
   font-size: 42px;
   font-style: italic;
@@ -121,7 +122,7 @@ a {
   margin-bottom: 14px;
 }
 
-.box h3,
+.box h2,
 .chat h2 {
   margin: 0;
   padding: 8px 10px;
@@ -214,7 +215,7 @@ textarea {
   box-sizing: border-box;
   border: 1px solid #999;
   font-family: Tahoma, Arial, sans-serif;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 #sendBtn {
@@ -296,4 +297,24 @@ footer span {
   .site-header nav {
     margin-top: 10px;
   }
+}
+
+body { padding-bottom: 40px; }
+.chat, .message > div { min-width: 0; }
+.message p { overflow-wrap: anywhere; line-height: 1.6; }
+.addressbar input { min-width: 0; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 4px; }
+button:disabled { color: #555; }
+footer { font-size: 14px; line-height: 1.6; }
+@media (max-width: 600px) {
+  .message { grid-template-columns: 32px minmax(0, 1fr); gap: 8px; padding: 10px; }
+  .avatar { width: 28px; height: 28px; }
+  .time { grid-column: 2; text-align: left; font-size: 14px; }
+  .titlebar { height: auto; min-height: 36px; gap: 8px; }
+  .window-buttons { flex-shrink: 0; }
+  footer span { float: none; display: block; }
+  .task { padding: 6px; font-size: 14px; }
+  .start { width: 76px; }
+  .clock { padding-right: 8px; font-size: 14px; }
+  #clearBtn { float: none; display: inline-block; margin-left: 10px; }
 }
