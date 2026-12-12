@@ -446,3 +446,47 @@ code{background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 
   .article-nav { gap: 8px; font-size: .875rem; justify-content: flex-end; }
   .reading { padding: 28px 20px 48px; }
 }
+
+/* Svetainės žemėlapis */
+.sitemap-page{
+  padding-top:48px;
+  padding-bottom:64px;
+}
+.sitemap-page h1{
+  max-width:none;
+  font-size:clamp(2rem,4vw,3rem);
+  line-height:1.15;
+  letter-spacing:-.035em;
+  margin-bottom:32px;
+}
+.sitemap-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;
+  align-items:start;
+}
+.sitemap-group{
+  padding:28px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+}
+.sitemap-group h2{font-size:1.25rem;line-height:1.4;margin:0 0 16px;letter-spacing:-.02em}
+.sitemap-group ul{list-style:none;padding:0;margin:0}
+.sitemap-group ul ul{margin:8px 0 16px 12px;padding-left:16px;border-left:2px solid var(--line)}
+.sitemap-group li + li{margin-top:4px}
+.sitemap-group a{
+  display:inline-block;
+  padding:8px 0;
+  color:var(--blue);
+  font-size:1rem;
+  line-height:1.5;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.sitemap-group a:hover{color:var(--ink)}
+@media (max-width:700px){
+  .sitemap-grid{grid-template-columns:1fr}
+  .sitemap-group{padding:22px}
+  .sitemap-page{padding-top:32px;padding-bottom:40px}
+}

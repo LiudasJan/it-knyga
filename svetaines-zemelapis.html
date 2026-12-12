@@ -51,28 +51,44 @@
     gtag('config', 'G-TL7S2C4CYR');
   </script>
 
-  <main class="section">
-    <div class="wrap">
-      <p><a href="./">IT Knyga</a></p>
-      <h1>Svetainės žemėlapis</h1>
-      <nav aria-label="Svetainės puslapiai">
+  <header class="topbar">
+    <nav class="wrap nav" aria-label="Pagrindinė navigacija">
+      <a class="brand" href="./">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span><strong>IT Knyga</strong><small>Liudas Jankauskas</small></span>
+      </a>
+      <a class="button secondary" href="./#isigyti">Įsigyti knygą</a>
+    </nav>
+  </header>
+
+  <main class="sitemap-page wrap">
+    <h1>Svetainės žemėlapis</h1>
+    <nav class="sitemap-grid" aria-label="Svetainės puslapiai">
+      <section class="sitemap-group" aria-labelledby="zemelapis-knyga">
+        <h2 id="zemelapis-knyga">Knyga ir autorius</h2>
         <ul>
-          <li>
-            <a href="./">Lengvas būdas tapti IT specialistu</a>
+          <li><a href="./">Lengvas būdas tapti IT specialistu</a>
             <ul>
               <li><a href="./#apie">Apie knygą</a></li>
               <li><a href="./#isigyti">Kur įsigyti knygą</a></li>
-              <li><a href="./#istrauka">Knygos ištrauka</a> (<a href="./preview.pdf">PDF</a>)</li>
+              <li><a href="./#istrauka">Knygos ištrauka</a></li>
+              <li><a href="./preview.pdf">Atsisiųsti ištrauką PDF</a></li>
               <li><a href="./#autorius">Apie autorių</a></li>
-              <li><a href="./event/">Knygos pristatymas Vilniuje</a></li>
+              <li><a href="./#api-testavimas" lang="en">The Power of Ten for API Testing</a></li>
             </ul>
           </li>
+          <li><a href="./event/">Knygos pristatymas Vilniuje</a></li>
+        </ul>
+      </section>
+      <section class="sitemap-group" aria-labelledby="zemelapis-straipsniai">
+        <h2 id="zemelapis-straipsniai">Straipsniai ir retro ChatGPT</h2>
+        <ul>
           <li><a href="./kaip-isleisti-knyga.html">Kaip išleisti knygą Lietuvoje</a></li>
           <li><a href="./ar-ai-pakeis-programuotojus/">Ar AI pakeis programuotojus? ChatGPT 2005 metais</a></li>
-          <li><a href="./2005-chatgpt/">ChatGPT 2005 metais – retro demonstracija</a></li>
+          <li><a href="./2005-chatgpt/">ChatGPT 2005 metais</a></li>
         </ul>
-      </nav>
-    </div>
+      </section>
+    </nav>
   </main>
 </body>
 </html>
